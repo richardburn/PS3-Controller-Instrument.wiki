@@ -12,7 +12,8 @@ Note data is generated in three different ways:
 
 The sounds are derived from simple sine oscillators and based on either amplitude modulation or frequency modulation.  The MIDI data may also be exported to another application such as Logic, for triggering sounds.
 
-A video giving a brief overview of the controller capabilities may be found here: https://youtu.be/Krk63iqmsvY
+A video giving a brief overview of the controller capabilities may be found here: https://drive.google.com/open?id=0B4toebW0hzfAZnZqMDZhR19OTEk&authuser=0
+
 
 
 
