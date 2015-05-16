@@ -2,6 +2,6 @@ The PS3 Controller Instrument is very easy to play at its most simple level. Usi
 
 The relative pitch mode allows for fast runs but the player will need to take time to learn how to make these runs musically pleasing, particularly if playing with other instruments. The continuous nature of the theremin takes further practice to achieve accurate intonation. 
 
-At it's most complex, it is possible to use all three note generation modes at once and this 'many to many' mapping affords a wealth of creative possibilities but will take significant time and practice for the player to be able to to coordinate all three methods of control along with the additional pitch bend and sustain parameters.
+At it's most complex, it is possible to use all three note generation modes at once.  Hunt and Kirk would describe this as a 'many to many' mapping, which affords a wealth of creative possibilities, allowing players to improve over time. It will, of course, take significant time and practice for the player to be able to to coordinate all three methods of control along with the additional pitch bend and sustain parameters in the pursuit of mastery of the instrument.
 
 These multiple layers of playability should ensure that the controller is seen as an instrument rather than a toy or gadget and that it is unlikely to become quickly boring.
