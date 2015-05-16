@@ -7,7 +7,7 @@ In general, the controller is very intuitive to use. The three note generators a
 * **Select Button**, for notes _Relative_ to the previous note (FM synth)
 * **L3 Button** for _Pitched_ Notes according to the selected scale (organ)
 * **R3 Button** for _Smooth_ continuous sine oscillator output (Theremin)
-* **Start Button** turns on the audio output
+The **Start Button** turns on the audio output
 
 Octave and Key signature are changed using the shoulder buttons, while the scale is selected using the up arrow key.  Tilting the controller affects tremolo on the organ sound and volume on the theremin.The right hand joystick is used for pitch bending in the X axis and sustain of external MIDI notes in the Y axis.
 
