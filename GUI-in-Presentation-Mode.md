@@ -6,4 +6,4 @@ The bottom right hand block allows the user to choose whether to output to exter
 
 The top block gives visual feedback of octave, key, scale, note number, frequency and pitch bend information.
 
-A more detailed description of functionality is given on the user interface page.
+**A more detailed description of functionality is given on the user interface controls page.**
