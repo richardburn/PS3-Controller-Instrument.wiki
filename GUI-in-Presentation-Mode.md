@@ -5,3 +5,5 @@ This image shows the Max patch in Presentation Mode.  The GUI allows the user to
 The bottom right hand block allows the user to choose whether to output to external MIDI devices and other software programs on the local system.
 
 The top block gives visual feedback of octave, key, scale, note number, frequency and pitch bend information.
+
+A more detailed description of functionality is given on the user interface page.
