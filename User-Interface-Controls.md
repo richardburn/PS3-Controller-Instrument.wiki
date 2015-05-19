@@ -16,7 +16,7 @@ The organ stops affect the sound of the pitched instrument in a similar manner t
 
 ![organ stops](https://cloud.githubusercontent.com/assets/11963116/7700794/3fcbac7c-fe19-11e4-8a6d-0c614300dfea.png)
 
-The presets store the condition of all user accessible parameters and may be recalled by either clicking in the cells, or using the triangle button to select the cells incrementally. (note: the triangle button is labelled 'mute' but this relates to the ensemble instrument only).
+The presets store the condition of all user accessible parameters and may be recalled by either clicking in the cells, or using the triangle button to select the cells incrementally. (note: the triangle button is labelled 'mute' but this relates to the ensemble instrument only). Presets are stored by shift-clicking in any of the cells.
 
 ![presets](https://cloud.githubusercontent.com/assets/11963116/7700798/3fd327f4-fe19-11e4-950c-faee00997e75.png)
 
