@@ -2,7 +2,7 @@ In designing a new musical interface, the importance of mapping seems to be a pr
 
 Fels, Gadd and Mulder (2002) examine the importance of mapping and transparency in the design of new devices and the principles exposed in their work have been given due consideration in the design of the PS3 controller instrument. 
 
-In order to make the instrument more than just a toy it was necessary to make use of many to many mappings (Hunt, Wanderley and Paradis, 2003).  This would enable the player to become increasingly proficient over a period of time.  In addition, the investment of time would be rewarded by increasing skill on the part of the player.
+In order to make the instrument more than just a toy it was necessary to implement many to many mappings (Hunt, Wanderley and Paradis, 2003).  This would enable the player to become increasingly proficient over a period of time.  In addition, the investment of time would be rewarded by increasing skill on the part of the player.
 
 There are similar instruments, both prototype and fully commercial, that have given players of virtual instruments freedom from the conventional keyboard.  The Samchillian provides relative pitch based playability utilising a computer keyboard, however, this instrument did not achieve commercial success, perhaps because of the limitations of playability (monophonic only and very difficult to play melody, rather than just a series of ascending or descending runs). The Eigenharp is a good example of a complex instrument that combines many playing techniques; the many to many mappings certainly ensure that practice is required and the level of virtuosity achievable can be seen in the impressive demonstrations given by the company. 
 
